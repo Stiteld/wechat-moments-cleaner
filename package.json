@@ -1,0 +1,13 @@
+{
+  "name": "wechat-moments-cleaner",
+  "version": "0.3.4",
+  "description": "Standalone Windows GUI + CLI cleaner for my own WeChat Moments (no agent/runtime dependency)",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "python selftest.py",
+    "check": "node --check cleaner.mjs",
+    "build:exe": "powershell -ExecutionPolicy Bypass -File build.ps1"
+  }
+}
